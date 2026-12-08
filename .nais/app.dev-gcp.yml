@@ -10,5 +10,7 @@ spec:
             users:
               - name: bro_datastream_bruker
         flags:
+          # brukes ikke, men må være på for å unngå errors:
+          # Ref: https://github.com/navikt/helsearbeidsgiver-bro-sykepenger/pull/175
           - name: cloudsql.logical_decoding
             value: "on"
