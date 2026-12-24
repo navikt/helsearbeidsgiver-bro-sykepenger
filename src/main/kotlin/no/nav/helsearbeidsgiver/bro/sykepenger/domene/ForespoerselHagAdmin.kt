@@ -27,6 +27,7 @@ class ForespoerselHagAdmin(
     val status: String,
     val erBegrenset: Boolean,
     val opprettet: LocalDateTime,
+    val forrigeKontaktFraSpleis: LocalDateTime,
 ) {
     constructor(forespoersel: ForespoerselDto) : this(
         orgnr = forespoersel.orgnr,
@@ -40,6 +41,7 @@ class ForespoerselHagAdmin(
         status = forespoersel.status.tilHagAdminStatus(),
         erBegrenset = forespoersel.type == Type.BEGRENSET,
         opprettet = forespoersel.opprettet,
+        forrigeKontaktFraSpleis = forespoersel.forrigeKontaktFraSpleis,
     )
 }
 
